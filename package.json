@@ -1,5 +1,5 @@
 {
-    "homepage": "https://skynetaiswaryaweb-dev.github.io/daily_tracker_system",
+  "homepage": "https://skynetaiswaryaweb-dev.github.io/daily_tracker_system",
   "name": "daily-expenses-tracker",
   "private": true,
   "version": "0.0.0",
@@ -10,7 +10,7 @@
   "lint": "eslint .",
   "preview": "vite preview",
   "predeploy": "npm run build",
-  "deploy": "gh-pages -d dist"
+"deploy": "gh-pages -d dist"
 },
   "dependencies": {
     "gh-pages": "^6.3.0",
